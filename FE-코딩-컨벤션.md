@@ -9,8 +9,6 @@
 
 ## 들여쓰기 및 문장 종료
 
-- space와 tab을 섞어 사용하지 않는다.
-- 공백 문자 2개를 사용한다.
 - 한 줄에 하나의 문장만 허용하며 종료 시 세미콜론(;)을 사용한다.
 
 ## 명명 규칙
@@ -18,11 +16,19 @@
 - 변수, 함수에는 카멜 케이스를 사용한다. (ex. camelCase)
 - 상수는 대문자 및 스네이크 케이스를 사용한다. (ex. SYMBOLIC_CONSTANTS)
 
+- 변수 : 첫글자 소문자 + 카멜케이스(camelCase) => 1,2/first,second 등의 의미없는 네이밍 지양 ex) `countBigNum`
+- 상수 : 대문자 + 스네이크케이스 (snake_case) => ex) `COUNT_BIG_NUM`
+- 함수 : 소문자 + 카멜케이스(camelCase) => 현재형 동사로 시작하게끔 변수명 설정하며 위와 같이 <br/> 1,2/first,second 등의 의미없는 네이밍 지양. ex)`calculatePlusEvenNum`
+- 컴포넌트 : 첫글자 대문자 + 카멜케이스(camelCase). 기능 중심으로 네이밍하고 상세페이지등 하위컴포넌트 필요시 <br/>최상위 페이지이름을 앞에 사용.
+ex) `Login / LoginDetail`
+
+- styled-components : 첫글자 대문자 + 카멜케이스(camelCase). 기능, 역할을 중심으로 네이밍. <br/>단, 가독성을 위해 원래 태그이름을 마지막에 사용.
+ex) `LoginFormContainerDiv`
+
+
 ## 선언과 할당
 
 - 값이 변하지 않는 변수는 `const`를, 값이 변하는 변수는 `let`을 사용하여 선언한다. `var`는 절대로 사용하지 않도록 한다.
-- const를 let 보다 위에 선언한다.
-- const와 let은 사용 시점에 선언 및 할당을 한다.
 
 ## 주석
 
@@ -61,13 +67,6 @@ const obj = {
 }
 ```
 
-## Styled-components
-- 호이스팅 방지를 위해 사용 전에 Styled-component를 선언한다.
-- 텍스트는 상대 단위 rem으로 정의한다.
-- CSS 속성이 1개인 경우에만 한 줄 정의를 허용하며, 2개 이상일 경우에는 개행을 강제한다.
-- CSS 정의 시 구분 콜론 앞은 공백을 허용하지 않으며 콜론 뒤는 항상 공백을 강제한다.
-- 컴포넌트 명은 S + Pascal Case 방식을 채택한다.
-- 클래스 명은 Kebab Case 방식을 채택한다.
 
 ## 참고자료
 [Toast UI 코딩 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)   
